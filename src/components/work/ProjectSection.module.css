@@ -1,0 +1,46 @@
+.project {
+  padding: 0 var(--page-padding) clamp(88px, 11vw, 176px);
+}
+
+.cover img {
+  width: 100%;
+  height: auto;
+}
+
+.caption {
+  padding: 18px 0 14px;
+}
+
+.caption h2 {
+  margin-bottom: 6px;
+  font-size: clamp(32px, 3.4vw, 56px);
+}
+
+.caption p + p {
+  max-width: 46ch;
+  margin-top: 8px;
+}
+
+/* On wide screens the caption sits beside the cover, which never gets taller
+   than the space under the navbar. */
+@media (min-width: 900px) and (min-aspect-ratio: 1/1) {
+  .lead {
+    display: flex;
+    align-items: flex-end;
+    gap: calc(var(--gap) * 1.4);
+  }
+
+  .cover {
+    flex: none;
+    width: min(
+      1400px,
+      calc(100vw - 2 * var(--page-padding) - 320px),
+      calc((100vh - var(--nav-height) - 2 * var(--gap)) * var(--ratio))
+    );
+  }
+
+  .caption {
+    flex: 1;
+    padding: 0;
+  }
+}

@@ -1,0 +1,13 @@
+.section {
+  position: relative;
+  scroll-margin-top: var(--nav-height);
+}
+
+.mark {
+  position: absolute;
+  top: -50vh;
+  bottom: 50vh;
+  left: 0;
+  width: 1px;
+  pointer-events: none;
+}

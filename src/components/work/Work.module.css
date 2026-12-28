@@ -1,0 +1,5 @@
+/* Where the "Work" link lands: right below the hero. */
+.anchor {
+  display: block;
+  scroll-margin-top: calc(var(--nav-height) + var(--gap));
+}

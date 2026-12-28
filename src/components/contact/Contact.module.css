@@ -1,0 +1,23 @@
+.contact {
+  min-height: calc(100vh - var(--nav-height));
+  padding: clamp(16px, 2vw, 32px) var(--page-padding)
+    calc(64px + var(--safe-bottom));
+}
+
+.intro {
+  max-width: 26ch;
+  font-size: clamp(26px, 3.3vw, 52px);
+  line-height: 1.18;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
+}
+
+.action {
+  display: flex;
+  margin: 36px 0 14px;
+}
+
+.note {
+  display: block;
+  font-size: 16px;
+}

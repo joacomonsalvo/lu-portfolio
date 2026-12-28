@@ -1,0 +1,18 @@
+.row {
+  display: grid;
+  gap: 18px 5vw;
+  margin-top: clamp(44px, 5vw, 80px);
+  padding-top: 22px;
+  border-top: 1px solid;
+}
+
+.title {
+  font-size: clamp(24px, 2vw, 30px);
+  letter-spacing: 0;
+}
+
+@media (min-width: 900px) {
+  .row {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  }
+}

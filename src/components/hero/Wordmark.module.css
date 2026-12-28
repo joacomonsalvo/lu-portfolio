@@ -1,0 +1,28 @@
+/* The numbers at the end of each width are the proportions of the artwork:
+   the name fills the width, unless that would push it off the first screen. */
+.oneLine,
+.stacked {
+  height: auto;
+  fill: var(--ink);
+}
+
+.oneLine {
+  width: min(100%, calc((100vh - 200px - var(--safe-top)) * 3.1281));
+  width: min(100%, calc((100svh - 200px - var(--safe-top)) * 3.1281));
+}
+
+.stacked {
+  display: none;
+  width: min(100%, calc((100vh - 150px - var(--safe-top)) * 0.7787));
+  width: min(100%, calc((100svh - 150px - var(--safe-top)) * 0.7787));
+}
+
+@media (max-width: 600px) {
+  .oneLine {
+    display: none;
+  }
+
+  .stacked {
+    display: block;
+  }
+}
