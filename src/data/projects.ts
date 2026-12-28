@@ -230,35 +230,7 @@ export const projects: Project[] = [
       },
     ],
   },
-  {
-    id: "lobster-lab",
-    name: "Lobster Lab",
-    details: "Brand identity, 2025. Self-initiated",
-    description: "The goal: a modern coastal restaurant that still honors traditional seafood. The answer: thin capitals crossed by a loose script, in terracotta and ivory.",
-    ground: "#BF4219",
-    ink: "#F6F1DE",
-    lead: {
-      src: "/images/projects/lobster-lab/tote.webp",
-      mobileSrc: "/images/projects/lobster-lab/tote-mobile.webp",
-      width: 1300,
-      height: 918,
-      alt: "Terracotta Lobster Lab tote bag hanging against a rock wall",
-    },
-    rows: [
-      {
-        layout: "full",
-        images: [
-          {
-            src: "/images/projects/lobster-lab/stories.webp",
-            mobileSrc: "/images/projects/lobster-lab/stories-mobile.webp",
-            width: 1301,
-            height: 919,
-            alt: "Three Lobster Lab social media stories on terracotta",
-          },
-        ],
-      },
-    ],
-  },
+
   {
     id: "wip",
     name: "The WIP Cases",

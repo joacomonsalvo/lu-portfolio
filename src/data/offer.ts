@@ -9,7 +9,7 @@ export const offer = {
     "Color palette and typefaces",
     "A 6-page mini brand guide",
     "3 applications: profile, cover and business card",
-    "A one-page landing in your new brand, built with AI and published on your domain",
+    "A one-page landing with your new brand",
     "2 rounds of changes",
   ],
   steps: [
